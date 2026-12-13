@@ -1,0 +1,14 @@
+{
+    "DESIGN_NAME": "async_fifo",
+    "VERILOG_FILES": [
+        "dir::sync_2ff.v",
+        "dir::fifo_mem.v",
+        "dir::rptr_empty.v",
+        "dir::wptr_full.v",
+        "dir::async_fifo.v"
+    ],
+    "CLOCK_PORT": "wr_clk",
+    "CLOCK_PERIOD": 10.0,
+    "PNR_SDC_FILE": "dir::async_fifo.sdc",
+    "SIGNOFF_SDC_FILE": "dir::async_fifo.sdc"
+}
