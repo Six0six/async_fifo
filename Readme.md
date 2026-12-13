@@ -11,7 +11,7 @@ A parameterized, dual-clock **Asynchronous FIFO** designed from scratch in modul
 
 ## RTL-to-GDSII Physical Design Results
 
-![Asynchronous FIFO SkyWater 130nm GDSII Layout](images/layout.png)
+![Asynchronous FIFO SkyWater 130nm GDSII Layout](layout.png)
 
 ### Physical Implementation & Multi-Corner Signoff Summary
 
